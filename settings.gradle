@@ -1,0 +1,4 @@
+rootProject.name = 'ss09-md04-rikkei'
+include 'config-server'
+include 'pharmacy-service'
+include 'warehouse-service'
